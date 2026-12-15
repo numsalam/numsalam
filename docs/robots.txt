@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://numsalam.github.io/numsalam/sitemap.xml
